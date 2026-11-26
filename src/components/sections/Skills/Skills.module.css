@@ -12,20 +12,10 @@
 }
 
 .card {
-  padding: 30px;
+  padding: 12px 0; border-top: 1px solid var(--border);
 }
 
-.icon {
-  display: grid;
-  place-items: center;
-  width: 56px;
-  height: 56px;
-  border-radius: 16px;
-  font-size: 28px;
-  background: linear-gradient(135deg, rgba(124, 92, 255, 0.2), rgba(34, 211, 238, 0.12));
-  border: 1px solid var(--border-strong);
-  transform: translateZ(40px);
-}
+
 
 .title {
   margin: 20px 0 8px;
@@ -48,6 +38,6 @@
     grid-template-columns: 1fr;
   }
   .card {
-    padding: 24px;
+    padding: 8px 0;
   }
 }

@@ -19,7 +19,13 @@ export function ProjectShot({ project, variant = 'card', eager }: ProjectShotPro
 
   return (
     <motion.div layoutId={`shot-${project.slug}`} className={`${styles.stage} ${styles[variant]}`} aria-hidden="true">
-      {shots ? (
+      {project.slug === 'ahk-binder' ? (
+        <div className={styles.sample}>
+          <span>configs/male.txt</span>
+          <code><b>.банк</b><br />/ctp 315 -277 54</code>
+          <code><b>.пд</b><br />/ctp 429 -980 30.50</code>
+        </div>
+      ) : shots ? (
         <>
           <div className={styles.browser}>
             <div className={styles.bar}>

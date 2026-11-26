@@ -1,6 +1,159 @@
 {
-  "generatedAt": "2026-11-14T21:34:06.043Z",
+  "generatedAt": "2026-11-26T09:09:41.213Z",
   "projects": [
+    {
+      "id": "hatiksu/ahk_binder@main",
+      "slug": "ahk-binder",
+      "title": "Binder by Hatiksu",
+      "text": "Биндер для администраторов Majestic RP. Короткие триггеры подставляют в чат команды, координаты и ответы игрокам.",
+      "tags": [
+        "AutoHotkey v2",
+        "Windows",
+        "Majestic RP"
+      ],
+      "points": [
+        "Например, набери .банк и нажми пробел. В чате появится /ctp 315 -277 54.",
+        "Триггеры можно искать, редактировать и переносить между профилями через файлы .txt.",
+        "Для запуска установи AutoHotkey v2, распакуй ZIP целиком и открой Binder by Hatiksu.ahk."
+      ],
+      "mockup": "generic",
+      "icon": "🚀",
+      "code": "https://github.com/hatiksu/ahk_binder",
+      "repo": "hatiksu/ahk_binder",
+      "en": {
+        "title": "Binder by Hatiksu",
+        "text": "A Windows shortcut tool for Majestic RP admins. Short triggers expand into chat commands, coordinates and replies to players.",
+        "points": [
+          "Type .банк followed by a space to insert /ctp 315 -277 54 in chat.",
+          "Search and edit triggers, or move them between profiles using .txt files.",
+          "Install AutoHotkey v2, extract the entire ZIP and open Binder by Hatiksu.ahk."
+        ]
+      },
+      "updatedAt": "2026-11-25T12:04:46Z",
+      "order": 0,
+      "releases": [
+        {
+          "tag": "v0.11.0",
+          "name": "Binder by Hatiksu 0.11.0",
+          "publishedAt": "2026-11-25T11:48:22Z",
+          "notes": "Добавлены массовые наказания. Вводи готовые команды и добавляй их в список. Выдача запускается назначенной клавишей в игре, команды отправляются по порядку раз в секунду.\n\nДобавлен глобальный кликер с выбором кнопки мыши и интервала. Одна назначенная клавиша включает и выключает его в любом приложении. При смене окна он продолжает работать.\n\nУбраны лишние задержки обычных триггеров и служебные подписи на страницах. В настройках убран выбор окна игры, оставшиеся поля и кнопки сгруппированы.\n\nПри обновлении сохраните папку `data`.\n\n[Поддержка в Discord](https://discord.gg/HhEAgE3XGZ).",
+          "installer": {
+            "name": "Binder-by-Hatiksu-v0.11.0.zip",
+            "url": "https://github.com/hatiksu/ahk_binder/releases/download/v0.11.0/Binder-by-Hatiksu-v0.11.0.zip",
+            "size": 231797,
+            "downloads": 4
+          }
+        },
+        {
+          "tag": "v0.10.7",
+          "name": "Binder by Hatiksu 0.10.7",
+          "publishedAt": "2026-11-25T11:36:56Z",
+          "notes": "Исправлено повторное срабатывание триггеров на пробеле и Enter. После подстановки сокращение сбрасывается, чтобы повторное нажатие не вставляло команду заново и не стирало уже введённый текст. Исправление работает и для команд при входе.\n\nПри обновлении сохраните папку `data`.\n\n[Поддержка в Discord](https://discord.gg/HhEAgE3XGZ).",
+          "installer": {
+            "name": "Binder-by-Hatiksu-v0.10.7.zip",
+            "url": "https://github.com/hatiksu/ahk_binder/releases/download/v0.10.7/Binder-by-Hatiksu-v0.10.7.zip",
+            "size": 226054,
+            "downloads": 1
+          }
+        },
+        {
+          "tag": "v0.10.6",
+          "name": "Binder by Hatiksu 0.10.6",
+          "publishedAt": "2026-11-24T20:15:50Z",
+          "notes": "В настройках появилась кнопка «Перезапустить биндер». Перед перезапуском сохраняются параметры профиля, старый OCR-процесс завершается.\n\nВставка через буфер обмена убрана. Текст триггеров, биндов и команд при входе передаётся быстрым прямым вводом.\n\nПри обновлении сохраните папку `data`.\n\n[Поддержка в Discord](https://discord.gg/HhEAgE3XGZ).",
+          "installer": {
+            "name": "Binder-by-Hatiksu-v0.10.6.zip",
+            "url": "https://github.com/hatiksu/ahk_binder/releases/download/v0.10.6/Binder-by-Hatiksu-v0.10.6.zip",
+            "size": 225978,
+            "downloads": 3
+          }
+        },
+        {
+          "tag": "v0.10.5",
+          "name": "Binder by Hatiksu 0.10.5",
+          "publishedAt": "2026-11-24T19:17:39Z",
+          "notes": "В истории обновлений вместо «Предыдущая версия» теперь отображается дата выхода релиза. У текущей версии сохранена прежняя подпись.\n\nПри обновлении сохраните папку `data`.\n\n[Поддержка в Discord](https://discord.gg/HhEAgE3XGZ).",
+          "installer": {
+            "name": "Binder-by-Hatiksu-v0.10.5.zip",
+            "url": "https://github.com/hatiksu/ahk_binder/releases/download/v0.10.5/Binder-by-Hatiksu-v0.10.5.zip",
+            "size": 226385,
+            "downloads": 3
+          }
+        },
+        {
+          "tag": "v0.10.4",
+          "name": "Binder by Hatiksu 0.10.4",
+          "publishedAt": "2026-11-19T16:28:31Z",
+          "notes": "Текст триггеров, биндов и команд при входе теперь вставляется целиком, без побуквенного набора. Пробелы в шаблонах объединяются с текстом, а Enter и перемещения курсора выполняются в прежнем порядке.\n\nПосле вставки восстанавливается буфер обмена. Если за это время вы скопировали что-то новое, новое содержимое сохраняется.\n\nПри обновлении сохраните папку `data`.\n\n[Поддержка в Discord](https://discord.gg/HhEAgE3XGZ).",
+          "installer": {
+            "name": "Binder-by-Hatiksu-v0.10.4.zip",
+            "url": "https://github.com/hatiksu/ahk_binder/releases/download/v0.10.4/Binder-by-Hatiksu-v0.10.4.zip",
+            "size": 225966,
+            "downloads": 5
+          }
+        },
+        {
+          "tag": "v0.10.3",
+          "name": "Binder by Hatiksu 0.10.3",
+          "publishedAt": "2026-11-19T16:19:52Z",
+          "notes": "Исправлено накопление фоновых OCR-процессов после перезапусков. Обработка ввода стала легче, а неизменившиеся данные автосчётчика больше не перечитываются постоянно.\n\nОверлей репортов уменьшен: остались только счётчики за день и неделю, без крупных заголовков и шкалы.\n\nНа главной добавлены поля `%chhdis%`, `%chcrimedis%` и `%chgosdis%` для чифхелперов, чифкрайма и чифгос. Значения сохраняются и подставляются в шаблоны.\n\nПодтверждение закрытия репорта больше не сбрасывается при быстром открытии следующего обращения после пустой панели.\n\nПри обновлении сохраните папку `data`.\n\n[Поддержка в Discord](https://discord.gg/HhEAgE3XGZ).",
+          "installer": {
+            "name": "Binder-by-Hatiksu-v0.10.3.zip",
+            "url": "https://github.com/hatiksu/ahk_binder/releases/download/v0.10.3/Binder-by-Hatiksu-v0.10.3.zip",
+            "size": 224725,
+            "downloads": 1
+          }
+        },
+        {
+          "tag": "v0.10.2",
+          "name": "Binder by Hatiksu 0.10.2",
+          "publishedAt": "2026-11-19T15:45:59Z",
+          "notes": "Добавлена команда `/gm` в «Команды при входе». Отметьте её, чтобы запускать вместе с остальным набором.\n\nПри обновлении сохраните папку `data`.\n\n[Поддержка в Discord](https://discord.gg/HhEAgE3XGZ).",
+          "installer": {
+            "name": "Binder-by-Hatiksu-v0.10.2.zip",
+            "url": "https://github.com/hatiksu/ahk_binder/releases/download/v0.10.2/Binder-by-Hatiksu-v0.10.2.zip",
+            "size": 223918,
+            "downloads": 3
+          }
+        },
+        {
+          "tag": "v0.10.1",
+          "name": "Binder by Hatiksu 0.10.1",
+          "publishedAt": "2026-11-19T15:44:11Z",
+          "notes": "Убраны дубли выбора ESP и фракции с главной. Отдельных кнопок /esp и /templeader в списке команд тоже больше нет.\n\nESP добавляется в набор выбором типа 1, 2 или 3. Темплидерка добавляется выбором фракции. Для исключения из набора доступны «Выкл.» и «Не использовать».\n\nИсправлена белая заливка кнопок после изменения текста.\n\nПри обновлении сохраните папку `data`.\n\n[Поддержка в Discord](https://discord.gg/HhEAgE3XGZ).",
+          "installer": {
+            "name": "Binder-by-Hatiksu-v0.10.1.zip",
+            "url": "https://github.com/hatiksu/ahk_binder/releases/download/v0.10.1/Binder-by-Hatiksu-v0.10.1.zip",
+            "size": 223892,
+            "downloads": 2
+          }
+        },
+        {
+          "tag": "v0.10.0",
+          "name": "Binder by Hatiksu 0.10.0",
+          "publishedAt": "2026-11-19T15:19:48Z",
+          "notes": "На главной появилась кнопка «Команды при входе». Отметьте нужные команды и запускайте весь набор одним триггером или сочетанием клавиш. По умолчанию это `.вход` и пробел в открытом чате игры.\n\nДля ESP доступны варианты 1, 2 и 3. Для /templeader выбирается фракция, варианта 0 нет. Выбор сохраняется после перезапуска. При переключении в другое окно выполнение команд останавливается.\n\nКомментарии из кода проекта удалены.\n\nПри обновлении сохраните папку `data`.\n\n[Поддержка в Discord](https://discord.gg/HhEAgE3XGZ).",
+          "installer": {
+            "name": "Binder-by-Hatiksu-v0.10.0.zip",
+            "url": "https://github.com/hatiksu/ahk_binder/releases/download/v0.10.0/Binder-by-Hatiksu-v0.10.0.zip",
+            "size": 224065,
+            "downloads": 1
+          }
+        },
+        {
+          "tag": "v0.9.1",
+          "name": "Binder by Hatiksu 0.9.1",
+          "publishedAt": "2026-11-18T21:26:38Z",
+          "notes": "Обновлена ссылка на сервер Discord в приложении и документации.\n\nДля обновления распакуйте архив и сохраните свою папку `data`.\n\n[Поддержка в Discord](https://discord.gg/HhEAgE3XGZ)",
+          "installer": {
+            "name": "Binder-by-Hatiksu-v0.9.1.zip",
+            "url": "https://github.com/hatiksu/ahk_binder/releases/download/v0.9.1/Binder-by-Hatiksu-v0.9.1.zip",
+            "size": 225213,
+            "downloads": 4
+          }
+        }
+      ]
+    },
     {
       "id": "hatiksu/finance-tracker@main",
       "slug": "finance-tracker",
@@ -11,7 +164,7 @@
         "TypeScript",
         "PWA",
         "IndexedDB",
-        "Claude API"
+        "AI API"
       ],
       "points": [
         "Траты одной строкой: «кофе 350», «такси 420 вчера» — сумма, дата и категория распознаются сами",
@@ -102,13 +255,13 @@
       "id": "hatiksu/ai-photo-editor@main",
       "slug": "ai-photo-editor",
       "title": "Фоторедактор с ИИ",
-      "text": "Мобильный фоторедактор с нейросетями: удаляет фон прямо на телефоне, сам улучшает фото и понимает правки текстом через Claude. Ставится как приложение и работает без интернета.",
+      "text": "Мобильный фоторедактор с нейросетями: удаляет фон прямо на телефоне, сам улучшает фото и применяет правки по текстовому запросу. Ставится как приложение и работает без интернета.",
       "tags": [
         "React",
         "TypeScript",
         "Web Workers",
         "Canvas",
-        "Claude API",
+        "AI API",
         "PWA"
       ],
       "points": [
@@ -122,7 +275,7 @@
       "repo": "hatiksu/ai-photo-editor",
       "en": {
         "title": "AI Photo Editor",
-        "text": "A mobile photo editor powered by neural networks: removes backgrounds right on the phone, enhances photos automatically and understands edits in plain words via Claude. Installs like an app and works offline.",
+        "text": "A mobile photo editor powered by neural networks: removes backgrounds right on the phone, enhances photos automatically and applies edits from plain-language instructions. Installs like an app and works offline.",
         "points": [
           "On-device background removal — your photo never goes to a server",
           "AI assistant: “make it look like sunset” → ready-made adjustments and a caption",

@@ -18,7 +18,7 @@ const stack: Tech[] = [
   { name: 'SVG', color: '#ffb13b' },
   { name: 'Web Workers', color: '#e879f9' },
   { name: 'Web Audio', color: '#38bdf8' },
-  { name: 'Claude API', color: '#d97757' },
+  { name: 'AI API', color: '#d97757' },
   { name: 'ONNX / ML', color: '#7c5cff' },
   { name: 'PWA', color: '#5a0fc8' },
   { name: 'IndexedDB', color: '#f59e0b' },
@@ -33,7 +33,7 @@ const stack: Tech[] = [
 export const site = {
   name: 'Hatiksu',
   url: 'https://hatiksu.github.io/',
-  sections: ['skills', 'stack', 'projects', 'activity', 'contact'] as const,
+  sections: ['projects', 'skills', 'stack', 'activity', 'contact'] as const,
   stack,
   projects: generated.projects as PortfolioProject[],
   apps: (apps as AppsData).apps,

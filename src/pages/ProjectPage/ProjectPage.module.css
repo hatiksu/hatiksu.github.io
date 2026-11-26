@@ -73,8 +73,8 @@
   width: 84px;
   height: 84px;
   border-radius: 50%;
-  color: #fff;
-  background: linear-gradient(135deg, var(--a1), #5b3bff);
+  color: var(--bg);
+  background: var(--text);
   box-shadow: 0 20px 60px -10px var(--a1);
   opacity: 0;
   transform: scale(0.8);
@@ -100,7 +100,7 @@
 
 .block {
   padding: 32px;
-  border-radius: 24px;
+  border-radius: var(--radius);
   background: var(--card);
   border: 1px solid var(--border);
   backdrop-filter: blur(12px);
@@ -183,7 +183,7 @@
   flex-direction: column;
   gap: 6px;
   padding: 32px;
-  border-radius: 24px;
+  border-radius: var(--radius);
   border: 1px solid var(--border);
   background:
     radial-gradient(circle at 100% 0%, color-mix(in srgb, var(--a1) 30%, transparent), transparent 60%),

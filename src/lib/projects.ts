@@ -152,7 +152,7 @@ export function parseManifest(raw: unknown, source: ManifestSource): PortfolioPr
   }
 }
 
-export function parseReleases(raw: unknown): Release[] {
+export function parseReleases(raw: unknown, format: 'exe' | 'zip' = 'exe'): Release[] {
   if (!Array.isArray(raw)) return []
   const releases: Release[] = []
   for (const r of raw) {
@@ -163,8 +163,8 @@ export function parseReleases(raw: unknown): Release[] {
     const publishedAt = str(rel.published_at, 40)
     if (!tag || !publishedAt) continue
     const assets = Array.isArray(rel.assets) ? (rel.assets as Record<string, unknown>[]) : []
-    const exe = assets.find((a) => /\.exe$/i.test(str(a?.name, 200)))
-    const url = exe && httpsUrl(exe.browser_download_url)
+    const asset = assets.find((a) => str(a?.name, 200).toLowerCase().endsWith(`.${format}`))
+    const url = asset && httpsUrl(asset.browser_download_url)
     let notes = str(rel.body, 5000).replace(/\r\n/g, '\n')
     if (notes.length > NOTES_LIMIT) notes = notes.slice(0, NOTES_LIMIT).replace(/\s+\S*$/, '') + '…'
     releases.push({
@@ -172,7 +172,7 @@ export function parseReleases(raw: unknown): Release[] {
       name: str(rel.name, 100) || tag,
       publishedAt,
       notes,
-      ...(exe && url ? { installer: { name: str(exe.name, 200), url, size: num(exe.size), downloads: num(exe.download_count) } } : {}),
+      ...(asset && url ? { installer: { name: str(asset.name, 200), url, size: num(asset.size), downloads: num(asset.download_count) } } : {}),
     })
   }
   return releases.sort((a, b) => b.publishedAt.localeCompare(a.publishedAt)).slice(0, MAX_RELEASES)

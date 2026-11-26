@@ -3,7 +3,7 @@ import type { Dict } from './ru'
 export const en: Dict = {
   meta: {
     title: 'Hatiksu — developer',
-    description: 'Hatiksu — developer: web apps, interfaces and AI integrations.',
+    description: 'Projects by Anton (Hatiksu): a binder for Majestic RP, bots and browser games.',
   },
   nav: {
     skills: 'Skills',
@@ -28,11 +28,10 @@ export const en: Dict = {
     lang: 'Язык: русский',
   },
   hero: {
-    status: 'Open to new projects',
+    firstName: 'Anton.',
     hello: "Hi, I'm",
-    roles: ['Web developer', 'React frontend', 'I bring AI into products', 'I build fast interfaces'],
-    about:
-      'I build web apps that feel great to open: fast interfaces, clean code and smart AI-powered features — from image processing to LLM assistants.',
+    roles: ['I write Telegram bots', 'I build tools for Majestic RP', 'I make browser games'],
+    about: 'I made a timetable bot for college and a shortcut tool for Majestic RP admins. Here are those tools and a few games you can play in your browser.',
     projects: 'See projects →',
     scroll: 'Scroll down',
   },
@@ -43,10 +42,10 @@ export const en: Dict = {
   },
   skills: {
     eyebrow: 'What I do',
-    title: 'From idea to launch',
+    title: 'What I work on',
     items: [
       { icon: '⚡', title: 'Frontend', text: 'Modern interfaces with React and TypeScript — fast, responsive and lightweight.' },
-      { icon: '🤖', title: 'AI integration', text: 'Claude API and neural networks right in the browser: assistants, analysis, generation.' },
+      { icon: '🤖', title: 'AI integration', text: 'I build AI assistants, data analysis and content generation into web apps.' },
       { icon: '🎨', title: 'Graphics', text: 'Canvas, SVG and WebGL, pixel-level image processing, real-time effects.' },
       { icon: '🧩', title: 'UI/UX & motion', text: 'Smooth animations and thoughtful interfaces that are easy to use from the first try.' },
       { icon: '🖥️', title: 'Desktop & PWA', text: 'One app — in the browser, offline on your phone and as a Windows installer.' },
@@ -66,6 +65,7 @@ export const en: Dict = {
     tryIt: 'Try it here',
     demo: 'Open demo',
     code: 'Code on GitHub',
+    zip: 'Download ZIP',
     download: 'Download for Windows',
     downloads: 'downloads',
     telegram: 'Open in Telegram',
@@ -89,6 +89,7 @@ export const en: Dict = {
     close: 'Close',
     loading: 'Loading…',
     unavailable: 'The embedded version appears after the site is built (npm run apps).',
+    archiveHint: 'Requires Windows and AutoHotkey v2. Extract the ZIP and run Binder by Hatiksu.ahk.',
     installHint: 'Windows 10/11, 64-bit. If SmartScreen appears, choose “More info → Run anyway”.',
     version: 'Version',
     size: 'Size',
@@ -96,7 +97,7 @@ export const en: Dict = {
   },
   activity: {
     eyebrow: 'Activity',
-    title: 'Shipping code every week',
+    title: 'GitHub history',
     commits: 'commits this year',
     repos: 'public repositories',
     releases: 'releases',
@@ -148,6 +149,7 @@ export const en: Dict = {
     links: 'Links',
     open: 'Open',
     play: 'Launch',
+    zip: 'Download ZIP',
     download: 'Download',
     copyEmail: 'Copy email',
     emailCopied: 'Email copied',

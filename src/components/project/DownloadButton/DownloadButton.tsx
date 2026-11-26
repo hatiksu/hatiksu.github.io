@@ -10,7 +10,7 @@ export function DownloadButton({ project, variant = 'ghost' }: { project: Projec
   if (!installer) return null
   return (
     <Button href={installer.url} variant={variant} icon="windows" note={`${installer.tag} · ${formatMegabytes(installer.size, lang, t.units.mb)}`}>
-      {t.projects.download}
+      {installer.name.toLowerCase().endsWith('.zip') ? t.projects.zip : t.projects.download}
     </Button>
   )
 }

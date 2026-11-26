@@ -4,7 +4,8 @@
   left: 0;
   right: 0;
   z-index: 60;
-  border-bottom: 1px solid transparent;
+  background: var(--bg);
+  border-bottom: 1px solid var(--border);
   transition: background 0.3s, border-color 0.3s, backdrop-filter 0.3s;
 }
 
@@ -39,9 +40,7 @@
   display: flex;
   gap: 4px;
   padding: 5px;
-  border-radius: 999px;
-  border: 1px solid var(--border);
-  background: var(--surface);
+
 }
 
 .link {
@@ -67,8 +66,7 @@
   position: absolute;
   inset: 0;
   border-radius: 999px;
-  background: rgba(124, 92, 255, 0.25);
-  border: 1px solid rgba(124, 92, 255, 0.45);
+  top: auto; height: 2px; background: var(--a2);
 }
 
 .cta {

@@ -20,9 +20,9 @@ export function Projects({ projects }: { projects: Project[] }) {
   return (
     <section id="projects" className={styles.section}>
       <div className="container">
-        <SectionHeading eyebrow={t.projects.eyebrow} title={t.projects.title} />
+        <SectionHeading title={t.projects.title} />
         <div className={styles.list}>
-          {projects.map((raw, i) => {
+          {projects.map((raw) => {
             const project = localizeProject(raw, lang)
             const embedded = isEmbedded(project.slug)
             return (
@@ -32,24 +32,12 @@ export function Projects({ projects }: { projects: Project[] }) {
                 </a>
                 <div className={styles.body}>
                   <span className={styles.number}>
-                    {String(i + 1).padStart(2, '0')} · {t.projects.updated} {formatDate(project.updatedAt, lang)}
+                    {project.tags.slice(0, 2).join(' / ')} · {t.projects.updated} {formatDate(project.updatedAt, lang)}
                   </span>
                   <h3 className={styles.title}>
                     <a href={projectHref(project.slug)}>{project.title}</a>
                   </h3>
                   <p className={styles.text}>{project.text}</p>
-                  <div className={styles.tags}>
-                    {project.tags.map((tag) => (
-                      <span key={tag} className={styles.tag}>
-                        {tag}
-                      </span>
-                    ))}
-                  </div>
-                  <ul className={styles.points}>
-                    {project.points.map((point) => (
-                      <li key={point}>{point}</li>
-                    ))}
-                  </ul>
                   <div className={styles.actions}>
                     <Button href={projectHref(project.slug)} variant="primary" icon="next">
                       {t.projects.more}

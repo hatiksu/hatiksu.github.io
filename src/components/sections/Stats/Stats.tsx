@@ -9,7 +9,6 @@ export function Stats() {
   const stats = [
     { value: site.stack.length, label: t.stats.tech },
     { value: site.projects.length, label: t.stats.projects },
-    { value: '∞', label: t.stats.ideas },
   ]
   return (
     <section id="stats" className={styles.section}>

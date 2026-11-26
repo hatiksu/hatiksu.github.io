@@ -8,7 +8,6 @@ import { localizeProject } from './lib/projects'
 import { Navbar } from './components/layout/Navbar/Navbar'
 import { Footer } from './components/layout/Footer/Footer'
 import { PlayFrame } from './components/project/PlayFrame/PlayFrame'
-import { Background } from './components/ui/Background/Background'
 import { BackToTop } from './components/ui/BackToTop/BackToTop'
 import { ScrollProgress } from './components/ui/ScrollProgress/ScrollProgress'
 import { Toaster } from './components/ui/Toaster/Toaster'
@@ -73,7 +72,6 @@ function Shell() {
 
   return (
     <MotionConfig reducedMotion="user">
-      <Background />
       <ScrollProgress />
       <Navbar name={site.name} links={links} contacts={site.contacts} spy={route.page === 'home'} onSearch={() => {
           setPaletteUsed(true)

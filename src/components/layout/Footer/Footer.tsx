@@ -26,7 +26,7 @@ export function Footer({ name, links }: FooterProps) {
           ))}
         </nav>
         <p className={styles.copy}>
-          © {YEAR} {name}. {t.footer.made}
+          © {YEAR} {name}
         </p>
       </div>
     </footer>

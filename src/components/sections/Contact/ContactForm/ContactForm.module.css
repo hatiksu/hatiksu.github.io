@@ -87,9 +87,9 @@
   padding: 14px 24px;
   border: 0;
   border-radius: 14px;
-  background: linear-gradient(135deg, var(--a1), #5b3bff);
-  box-shadow: 0 12px 40px -12px var(--a1);
-  color: #fff;
+  background: var(--text);
+  box-shadow: none;
+  color: var(--bg);
   font: 600 16px var(--font-body);
   cursor: pointer;
   transition: transform 0.2s, opacity 0.2s;
@@ -129,7 +129,7 @@
   width: 64px;
   height: 64px;
   border-radius: 50%;
-  color: #fff;
+  color: var(--bg);
   background: linear-gradient(135deg, #22c55e, var(--a2));
   box-shadow: 0 16px 40px -10px #22c55e;
 }

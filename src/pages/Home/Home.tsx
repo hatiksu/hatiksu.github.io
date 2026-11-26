@@ -11,10 +11,10 @@ export function Home() {
   return (
     <>
       <Hero name={site.name} github={site.contacts.github} />
+      <Projects projects={site.projects} />
       <Stats />
       <Skills />
       <Stack stack={site.stack} />
-      <Projects projects={site.projects} />
       <Activity stats={site.github} github={site.contacts.github} />
       <Contact contacts={site.contacts} />
     </>

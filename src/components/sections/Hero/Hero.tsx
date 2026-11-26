@@ -1,120 +1,41 @@
-import { useRef } from 'react'
-import { motion, useScroll, useTransform, type Variants } from 'motion/react'
 import { usePreferences } from '../../../hooks/usePreferences'
 import { useTyping } from '../../../hooks/useTyping'
+import { projectHref } from '../../../lib/router'
+import { Icon } from '../../ui/Icon/Icon'
 import { Button } from '../../ui/Button/Button'
 import styles from './Hero.module.css'
 
-interface HeroProps {
-  name: string
-  github: string
-}
-
-const container: Variants = {
-  hidden: {},
-  show: { transition: { staggerChildren: 0.035, delayChildren: 0.2 } },
-}
-
-const letter: Variants = {
-  hidden: { y: '110%' },
-  show: { y: '0%', transition: { duration: 0.8, ease: [0.22, 1, 0.36, 1] } },
-}
-
-const fadeUp = (delay: number) => ({
-  initial: { opacity: 0, y: 24 },
-  animate: { opacity: 1, y: 0 },
-  transition: { duration: 0.8, delay, ease: [0.22, 1, 0.36, 1] as const },
-})
-
-function RevealWord({ text, className }: { text: string; className?: string }) {
-  return (
-    <span className={styles.word}>
-      <motion.span className={`${styles.char} ${className ?? ''}`} variants={letter}>
-        {text}
-      </motion.span>
-    </span>
-  )
-}
-
-function SplitText({ text }: { text: string }) {
-  return (
-    <span>
-      {text.split(' ').map((word, wi) => (
-        <span key={wi} className={styles.word}>
-          {[...word].map((ch, ci) => (
-            <motion.span key={ci} className={styles.char} variants={letter}>
-              {ch}
-            </motion.span>
-          ))}
-        </span>
-      ))}
-    </span>
-  )
-}
-
-export function Hero({ name, github }: HeroProps) {
+export function Hero({ name, github }: { name: string; github: string }) {
   const { t } = usePreferences()
-  const { status, roles, about } = t.hero
-  const ref = useRef<HTMLElement>(null)
-  const typed = useTyping(roles)
-  const { scrollYProgress } = useScroll({ target: ref, offset: ['start start', 'end start'] })
-  const y = useTransform(scrollYProgress, [0, 1], [0, 160])
-  const opacity = useTransform(scrollYProgress, [0, 0.8], [1, 0])
-  const scale = useTransform(scrollYProgress, [0, 1], [1, 0.94])
-
+  const typed = useTyping(t.hero.roles)
   return (
-    <section ref={ref} id="top" className={styles.hero}>
-      <motion.div className={`container ${styles.content}`} style={{ y, opacity, scale }}>
-        <motion.div className={styles.badge} {...fadeUp(0)}>
-          <i className={styles.dot} />
-          {status}
-        </motion.div>
-
-        <motion.h1 className={styles.title} variants={container} initial="hidden" animate="show" aria-label={`${t.hero.hello} ${name}`}>
-          <span aria-hidden="true">
-            <SplitText key={t.hero.hello} text={t.hero.hello} />
-            <br />
-            <RevealWord text={name} className="gradient-text" />
-          </span>
-        </motion.h1>
-
-        <motion.p className={styles.typed} {...fadeUp(0.7)}>
-          <span className={styles.prompt}>&gt;</span>
-          <span className={styles.typedText}>{typed}</span>
-          <span className={styles.cursor} aria-hidden="true" />
-          <span className="visually-hidden">{roles.join(', ')}</span>
-        </motion.p>
-
-        <motion.p className={styles.lead} initial={{ y: 24 }} animate={{ y: 0 }} transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }}>
-          {about}
-        </motion.p>
-
-        <motion.div className={styles.cta} {...fadeUp(1)}>
-          <Button href="#projects" variant="primary">
-            {t.hero.projects}
-          </Button>
-          <Button href={github} icon="github" external>
-            GitHub
-          </Button>
-        </motion.div>
-      </motion.div>
-
-      <motion.a
-        href="#stats"
-        className={styles.scroll}
-        aria-label={t.hero.scroll}
-        initial={{ opacity: 0 }}
-        animate={{ opacity: 1 }}
-        transition={{ delay: 1.6 }}
-      >
-        <span className={styles.mouse}>
-          <motion.span
-            className={styles.wheel}
-            animate={{ y: [0, 10, 0], opacity: [1, 0, 1] }}
-            transition={{ duration: 1.8, repeat: Infinity, ease: 'easeInOut' }}
-          />
-        </span>
-      </motion.a>
+    <section id="top" className={styles.hero}>
+      <div className={`container ${styles.content}`}>
+        <div>
+          <h1 className={styles.title}>
+            <span>{t.hero.hello} {t.hero.firstName}</span>
+            <strong>{name}</strong>
+          </h1>
+          <p className={styles.typed} aria-hidden="true">
+            <b>›</b> {typed}<i />
+          </p>
+          <p className={styles.lead}>{t.hero.about}</p>
+          <div className={styles.actions}>
+            <Button href="#projects" variant="primary">{t.hero.projects}</Button>
+            <Button href={github} icon="github" external>GitHub</Button>
+          </div>
+        </div>
+        <a className={styles.feature} href={projectHref('ahk-binder')}>
+          <div className={styles.cover}>
+            <span>Majestic RP</span>
+            <img src="images/keyboard.webp" alt="" width="1050" height="440" fetchPriority="high" />
+          </div>
+          <div className={styles.caption}>
+            <div><small>Windows / AutoHotkey v2</small><strong>Binder by Hatiksu</strong></div>
+            <span><Icon name="next" size={22} /></span>
+          </div>
+        </a>
+      </div>
     </section>
   )
 }

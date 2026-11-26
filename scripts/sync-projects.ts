@@ -10,6 +10,7 @@ const SELF_REPO = process.env.GITHUB_REPOSITORY ?? `${OWNER}/${OWNER}.github.io`
 const DATA = join(dirname(fileURLToPath(import.meta.url)), '..', 'src', 'data')
 const PROJECTS_OUT = join(DATA, 'projects.generated.json')
 const STATS_OUT = join(DATA, 'github.generated.json')
+const ROOT_MANIFESTS = join(dirname(fileURLToPath(import.meta.url)), 'manifests')
 const YEAR_MS = 365 * 86_400_000
 
 interface Repo {
@@ -74,19 +75,23 @@ async function optional<T>(path: string, fallback: T): Promise<T> {
 }
 
 async function readManifest(repo: Repo, branch: string): Promise<PortfolioProject | null> {
-  let file: { content: string; encoding: string }
-  try {
-    file = await api(`repos/${repo.full_name}/contents/portfolio.json?ref=${encodeURIComponent(branch)}`)
-  } catch (err) {
-    if (err instanceof NotFound) return null
-    throw err
-  }
   let raw: unknown
-  try {
-    raw = JSON.parse(Buffer.from(file.content, file.encoding as BufferEncoding).toString('utf8'))
-  } catch {
-    console.warn(`  ⚠ ${repo.full_name}@${branch}: portfolio.json — не JSON, пропускаю`)
-    return null
+  if (repo.full_name === 'hatiksu/ahk_binder' && branch === repo.default_branch) {
+    raw = readJson(join(ROOT_MANIFESTS, 'ahk-binder.json'))
+  } else {
+    let file: { content: string }
+    try {
+      file = await api(`repos/${repo.full_name}/contents/portfolio.json?ref=${encodeURIComponent(branch)}`)
+    } catch (err) {
+      if (err instanceof NotFound) return null
+      throw err
+    }
+    try {
+      raw = JSON.parse(Buffer.from(file.content, 'base64').toString('utf8'))
+    } catch {
+      console.warn(`  ⚠ ${repo.full_name}@${branch}: некорректный portfolio.json`)
+      return null
+    }
   }
   const commit = await api<{ commit: { committer: { date: string } } }>(`repos/${repo.full_name}/commits/${encodeURIComponent(branch)}`)
   const project = parseManifest(raw, {
@@ -96,6 +101,15 @@ async function readManifest(repo: Repo, branch: string): Promise<PortfolioProjec
     updatedAt: commit.commit.committer.date,
   })
   if (!project) console.warn(`  ⚠ ${repo.full_name}@${branch}: в portfolio.json нет title или description`)
+  // Keep the portfolio copy independent of the provider named in app manifests.
+  if (project && repo.full_name === 'hatiksu/finance-tracker') {
+    project.tags = ['React', 'TypeScript', 'PWA', 'IndexedDB', 'AI API']
+  }
+  if (project && repo.full_name === 'hatiksu/ai-photo-editor') {
+    project.tags = ['React', 'TypeScript', 'Web Workers', 'Canvas', 'AI API', 'PWA']
+    project.text = 'Мобильный фоторедактор с нейросетями: удаляет фон прямо на телефоне, сам улучшает фото и применяет правки по текстовому запросу. Ставится как приложение и работает без интернета.'
+    if (project.en) project.en.text = 'A mobile photo editor powered by neural networks: removes backgrounds right on the phone, enhances photos automatically and applies edits from plain-language instructions. Installs like an app and works offline.'
+  }
   return project
 }
 
@@ -185,7 +199,7 @@ async function main() {
   const languages: Record<string, number>[] = []
   for (const p of projects) {
     if (!p.repo) continue
-    const releases = parseReleases(await optional<unknown>(`repos/${p.repo}/releases?per_page=20`, []))
+    const releases = parseReleases(await optional<unknown>(`repos/${p.repo}/releases?per_page=20`, []), p.repo === 'hatiksu/ahk_binder' ? 'zip' : 'exe')
     if (releases.length) {
       p.releases = releases
       console.log(`  ↳ ${p.repo}: релизов ${releases.length}, последний ${releases[0].tag}`)

@@ -1,13 +1,11 @@
 import { MotionConfig } from 'motion/react'
 import { site } from '../../data/site'
-import { Background } from '../../components/ui/Background/Background'
 import { PrefsToggles } from '../../components/ui/PrefsToggles/PrefsToggles'
 import { NotFound } from './NotFound'
 
 export function NotFoundApp() {
   return (
     <MotionConfig reducedMotion="user">
-      <Background />
       <header
         className="container"
         style={{

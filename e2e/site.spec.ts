@@ -41,7 +41,7 @@ test('карточка ведёт на страницу проекта, «Все
 })
 
 test('кнопка скачивания ведёт на установщик из последнего релиза', async ({ page }) => {
-  const withRelease = generated.projects.find((p) => p.releases?.some((r) => r.installer))
+  const withRelease = generated.projects.find((p) => p.releases?.some((r) => r.installer?.name.endsWith('.exe')))
   test.skip(!withRelease, 'нет релизов с установщиком')
   await page.goto(`./#/project/${withRelease!.slug}`)
   const link = page.getByRole('link', { name: /Скачать для Windows/ })
@@ -189,4 +189,12 @@ test.describe('навигация на компьютере', () => {
     await page.getByRole('navigation', { name: 'Основная навигация' }).getByRole('link', { name: 'Проекты' }).click()
     await expect(page.getByRole('navigation', { name: 'Основная навигация' }).locator('[aria-current="true"]')).toHaveText('Проекты')
   })
+})
+
+test('биндер на главной ведёт к триггерам и архиву релиза', async ({ page }) => {
+  await page.goto('./')
+  await page.locator('#top').getByRole('link', { name: /Binder by Hatiksu/ }).click()
+  await expect(page.getByRole('heading', { level: 1, name: 'Binder by Hatiksu' })).toBeVisible()
+  await expect(page.getByRole('link', { name: /Скачать ZIP/ })).toHaveAttribute('href', /^https:\/\/github\.com\/hatiksu\/ahk_binder\/releases\/download\/.+\.zip$/)
+  await expect(page.getByText(/Например, набери .банк/)).toBeAttached()
 })

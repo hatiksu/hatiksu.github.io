@@ -40,7 +40,7 @@
   align-items: center;
   gap: 12px;
   padding: 14px 22px;
-  border-radius: 16px;
+  border-radius: 3px;
   white-space: nowrap;
   font-family: var(--font-mono);
   font-size: 15px;

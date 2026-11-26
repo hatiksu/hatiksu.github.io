@@ -1,36 +1,6 @@
-@property --angle {
-  syntax: '<angle>';
-  initial-value: 0deg;
-  inherits: false;
-}
-
-.section {
-  padding: 90px 0 40px;
-}
-
-.card {
-  position: relative;
-  padding: 1px;
-  border-radius: 32px;
-  background: conic-gradient(from var(--angle), var(--a1), var(--a2), var(--a3), var(--a1));
-  animation: rotate 6s linear infinite;
-}
-
-@keyframes rotate {
-  to {
-    --angle: 360deg;
-  }
-}
-
-.inner {
-  padding: clamp(48px, 8vw, 90px) 24px;
-  border-radius: 31px;
-  text-align: center;
-  background:
-    radial-gradient(circle at 50% 0%, rgba(124, 92, 255, 0.25), transparent 60%),
-    var(--bg-elevated);
-}
-
+.section { padding: 65px 0; }
+.card { border-top: 1px solid var(--border-strong); }
+.inner { padding: 45px 0; text-align: center; }
 .eyebrow {
   font-family: var(--font-mono);
   font-size: 13px;

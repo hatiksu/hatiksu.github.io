@@ -11,7 +11,7 @@ function Row({ items, reverse }: { items: Tech[]; reverse?: boolean }) {
       <div className={`${styles.track} ${reverse ? styles.reverse : ''}`}>
         {loop.map((tech, i) => (
           <span key={`${tech.name}-${i}`} className={styles.chip} aria-hidden={i >= items.length}>
-            <i style={{ background: tech.color, boxShadow: `0 0 14px ${tech.color}` }} />
+            <i style={{ background: tech.color }} />
             {tech.name}
           </span>
         ))}
@@ -26,7 +26,7 @@ export function Stack({ stack }: { stack: Tech[] }) {
   return (
     <section id="stack" className={styles.section}>
       <div className="container">
-        <SectionHeading eyebrow={t.stack.eyebrow} title={t.stack.title} />
+        <SectionHeading title={t.stack.title} />
       </div>
       <Reveal className={styles.rows}>
         <Row items={stack.slice(0, half)} />

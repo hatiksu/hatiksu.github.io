@@ -1,0 +1,22 @@
+{
+  "slug": "ahk-binder",
+  "title": "Binder by Hatiksu",
+  "description": "Биндер для администраторов Majestic RP. Короткие триггеры подставляют в чат команды, координаты и ответы игрокам.",
+  "code": "https://github.com/hatiksu/ahk_binder",
+  "tags": ["AutoHotkey v2", "Windows", "Majestic RP"],
+  "highlights": [
+    "Например, набери .банк и нажми пробел. В чате появится /ctp 315 -277 54.",
+    "Триггеры можно искать, редактировать и переносить между профилями через файлы .txt.",
+    "Для запуска установи AutoHotkey v2, распакуй ZIP целиком и открой Binder by Hatiksu.ahk."
+  ],
+  "order": 0,
+  "en": {
+    "title": "Binder by Hatiksu",
+    "description": "A Windows shortcut tool for Majestic RP admins. Short triggers expand into chat commands, coordinates and replies to players.",
+    "highlights": [
+      "Type .банк followed by a space to insert /ctp 315 -277 54 in chat.",
+      "Search and edit triggers, or move them between profiles using .txt files.",
+      "Install AutoHotkey v2, extract the entire ZIP and open Binder by Hatiksu.ahk."
+    ]
+  }
+}

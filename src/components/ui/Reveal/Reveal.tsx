@@ -9,15 +9,15 @@ interface RevealProps {
   as?: 'div' | 'li' | 'article'
 }
 
-export function Reveal({ children, delay = 0, y = 32, className, as = 'div' }: RevealProps) {
+export function Reveal({ children, delay = 0, y = 8, className, as = 'div' }: RevealProps) {
   const Tag = motion[as]
   return (
     <Tag
       className={className}
-      initial={{ opacity: 0, y, filter: 'blur(6px)' }}
+      initial={{ opacity: 0, y, filter: 'none' }}
       whileInView={{ opacity: 1, y: 0, filter: 'blur(0px)' }}
       viewport={{ once: true, margin: '-60px' }}
-      transition={{ duration: 0.8, delay, ease: [0.22, 1, 0.36, 1] }}
+      transition={{ duration: 0.25, delay, ease: [0.22, 1, 0.36, 1] }}
     >
       {children}
     </Tag>

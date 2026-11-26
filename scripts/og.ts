@@ -12,25 +12,18 @@ const dataUrl = (file: string) => (existsSync(file) ? `data:image/jpeg;base64,${
 
 function page(body: string) {
   return `<!doctype html><html><head><meta charset="utf-8">
-<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box;margin:0}
-body{width:1200px;height:630px;overflow:hidden;font-family:Inter,sans-serif;color:#eef0f6;
-background:radial-gradient(circle at 15% 10%,rgba(124,92,255,.55),transparent 50%),radial-gradient(circle at 95% 100%,rgba(34,211,238,.35),transparent 50%),radial-gradient(circle at 60% 40%,rgba(244,114,182,.18),transparent 45%),#07080c}
-.grid{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px);background-size:60px 60px}
-.wrap{position:relative;height:100%;padding:64px 72px;display:flex;flex-direction:column}
-.logo{font:800 30px Unbounded}.logo span{color:#22d3ee}
-.eyebrow{font:500 20px 'JetBrains Mono';color:#22d3ee;margin-top:auto}
-h1{font:800 64px/1.05 Unbounded;letter-spacing:-.02em;margin:14px 0 18px}
-.grad{background:linear-gradient(90deg,#7c5cff,#22d3ee,#f472b6);-webkit-background-clip:text;color:transparent}
-p{font-size:24px;line-height:1.45;color:#a3aabb;max-width:640px}
-.tags{display:flex;gap:10px;margin-top:26px;flex-wrap:wrap}
-.tags span{padding:6px 14px;border-radius:999px;font:500 17px 'JetBrains Mono';color:#22d3ee;border:1px solid rgba(34,211,238,.35);background:rgba(34,211,238,.08)}
-.shot{position:absolute;right:-40px;top:110px;width:560px;border-radius:16px;overflow:hidden;border:1px solid #2a2f3a;box-shadow:0 40px 80px -20px rgba(0,0,0,.9);transform:perspective(1200px) rotateY(-14deg)}
-.shot img{width:100%;display:block}
-.phone{position:absolute;right:60px;top:250px;width:180px;padding:5px;border-radius:26px;background:#050608;border:1px solid #2a2f3a;box-shadow:0 30px 60px -10px rgba(0,0,0,.9)}
-.phone img{width:100%;display:block;border-radius:21px}
-.narrow p,.narrow h1{max-width:580px}.narrow h1{font-size:48px}.narrow p{font-size:22px}
+body{width:1200px;height:630px;overflow:hidden;background:#f6f4ed;color:#24251f;font:24px system-ui,sans-serif}
+.wrap{position:relative;height:100%;display:flex;flex-direction:column;justify-content:flex-end;padding:66px 72px}
+.logo{position:absolute;top:46px;left:72px;font-weight:700}.logo span,.eyebrow{color:#a74625}
+.eyebrow{font:20px monospace;margin-bottom:18px}
+h1{font:italic 74px/1.06 Georgia,serif;letter-spacing:-.045em;margin:0 0 20px}
+p{max-width:720px;color:#505348;line-height:1.4}
+.shot,.phone{position:absolute;overflow:hidden;right:-35px;top:115px;width:500px}
+.phone{width:145px;right:45px;top:270px;border:5px solid #34352d;border-radius:20px}
+.shot img,.phone img{display:block;width:100%}
+.narrow h1,.narrow p{max-width:625px}
 </style></head><body><div class="grid"></div>${body}</body></html>`
 }
 
@@ -53,10 +46,9 @@ async function main() {
     'site.jpg',
     page(`<div class="wrap">
       <div class="logo">${NAME}<span>.</span></div>
-      <div class="eyebrow">// портфолио разработчика</div>
+      <div class="eyebrow">Портфолио разработчика</div>
       <h1>Привет, я <span class="grad">${NAME}</span></h1>
-      <p>Веб-приложения, игры и интеграции с ИИ. ${projects.length} проектов — попробовать прямо на сайте или скачать для Windows.</p>
-      <div class="tags">${['React', 'TypeScript', 'WebGL', 'Claude API', 'PWA'].map((t) => `<span>${t}</span>`).join('')}</div>
+      <p>Биндер для Majestic RP, расписание колледжа в Telegram и браузерные игры.</p>
     </div>`),
   )
 

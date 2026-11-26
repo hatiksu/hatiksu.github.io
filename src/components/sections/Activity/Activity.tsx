@@ -44,7 +44,7 @@ export function Activity({ stats, github }: { stats: GithubStats; github: string
   return (
     <section id="activity" className={styles.section}>
       <div className="container">
-        <SectionHeading eyebrow={t.activity.eyebrow} title={t.activity.title} />
+        <SectionHeading title={t.activity.title} />
 
         <div className={styles.totals}>
           {totals.map((s, i) => (

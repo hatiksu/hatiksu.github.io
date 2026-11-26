@@ -103,7 +103,7 @@ describe('mergeProjects', () => {
 
 describe('адрес страницы и репозиторий', () => {
   it('slug: из манифеста, затем из репозитория с кодом, затем из ветки', () => {
-    const branch = { ...source, repo: 'hatiksu/Claude-Code', branch: 'feature/orbit-game', isPrivate: true }
+    const branch = { ...source, repo: 'hatiksu/project-workspace', branch: 'feature/orbit-game', isPrivate: true }
     expect(parseManifest({ title: 'A', description: 'B', slug: 'My Game!' }, branch)!.slug).toBe('my-game')
     expect(parseManifest({ title: 'A', description: 'B', code: 'https://github.com/hatiksu/prism-puzzle' }, branch)!.slug).toBe('prism-puzzle')
     expect(parseManifest({ title: 'A', description: 'B' }, branch)!.slug).toBe('orbit-game')

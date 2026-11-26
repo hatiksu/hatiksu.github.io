@@ -72,9 +72,6 @@ export function Navbar({ name, links, contacts, spy, onSearch }: NavbarProps) {
               <kbd className={styles.kbd}>{isMac ? '⌘' : 'Ctrl'} K</kbd>
             </button>
             <PrefsToggles className={styles.prefs} />
-            <a href="#contact" className={styles.cta}>
-              {t.nav.cta}
-            </a>
             <Burger open={open} onToggle={() => setOpen((v) => !v)} controls={MENU_ID} />
           </div>
         </div>
