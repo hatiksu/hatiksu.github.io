@@ -195,6 +195,6 @@ test('биндер на главной ведёт к триггерам и ар�
   await page.goto('./')
   await page.locator('#top').getByRole('link', { name: /Binder by Hatiksu/ }).click()
   await expect(page.getByRole('heading', { level: 1, name: 'Binder by Hatiksu' })).toBeVisible()
-  await expect(page.getByRole('link', { name: /Скачать ZIP/ })).toHaveAttribute('href', /^https:\/\/github\.com\/hatiksu\/ahk_binder\/releases\/download\/.+\.zip$/)
+  await expect(page.getByRole('link', { name: /Скачать для Windows/ })).toHaveAttribute('href', /^https:\/\/github\.com\/hatiksu\/ahk_binder\/releases\/download\/[^/]+\/Binder-by-Hatiksu\.ahk$/)
   await expect(page.getByText(/Например, набери .банк/)).toBeAttached()
 })

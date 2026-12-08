@@ -87,7 +87,7 @@ export const ru = {
     close: 'Закрыть',
     loading: 'Загружаю…',
     unavailable: 'Встроенная версия появится после сборки сайта (npm run apps).',
-    archiveHint: 'Для Windows с AutoHotkey v2. Распакуй ZIP и запусти Binder by Hatiksu.ahk.',
+    binderHint: 'Для Windows с AutoHotkey v2. Открой скачанный .ahk. Если старая версия доступна только в ZIP, сначала распакуй архив.',
     installHint: 'Windows 10/11, 64 бита. Если появится SmartScreen — «Подробнее → Выполнить в любом случае».',
     version: 'Версия',
     size: 'Размер',

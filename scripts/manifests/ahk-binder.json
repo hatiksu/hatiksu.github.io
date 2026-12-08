@@ -7,7 +7,7 @@
   "highlights": [
     "Например, набери .банк и нажми пробел. В чате появится /ctp 315 -277 54.",
     "Триггеры можно искать, редактировать и переносить между профилями через файлы .txt.",
-    "Для запуска установи AutoHotkey v2, распакуй ZIP целиком и открой Binder by Hatiksu.ahk."
+    "Установи AutoHotkey v2, скачай и открой Binder-by-Hatiksu.ahk."
   ],
   "order": 0,
   "en": {
@@ -16,7 +16,7 @@
     "highlights": [
       "Type .банк followed by a space to insert /ctp 315 -277 54 in chat.",
       "Search and edit triggers, or move them between profiles using .txt files.",
-      "Install AutoHotkey v2, extract the entire ZIP and open Binder by Hatiksu.ahk."
+      "Install AutoHotkey v2, then download and open Binder-by-Hatiksu.ahk."
     ]
   }
 }

@@ -152,7 +152,9 @@ export function parseManifest(raw: unknown, source: ManifestSource): PortfolioPr
   }
 }
 
-export function parseReleases(raw: unknown, format: 'exe' | 'zip' = 'exe'): Release[] {
+type ReleaseFormat = 'exe' | 'ahk' | 'zip'
+
+export function parseReleases(raw: unknown, formats: readonly ReleaseFormat[] = ['exe']): Release[] {
   if (!Array.isArray(raw)) return []
   const releases: Release[] = []
   for (const r of raw) {
@@ -163,7 +165,9 @@ export function parseReleases(raw: unknown, format: 'exe' | 'zip' = 'exe'): Rele
     const publishedAt = str(rel.published_at, 40)
     if (!tag || !publishedAt) continue
     const assets = Array.isArray(rel.assets) ? (rel.assets as Record<string, unknown>[]) : []
-    const asset = assets.find((a) => str(a?.name, 200).toLowerCase().endsWith(`.${format}`))
+    const asset = formats
+      .map((format) => assets.find((a) => str(a?.name, 200).toLowerCase().endsWith(`.${format}`) && httpsUrl(a.browser_download_url)))
+      .find((a) => a !== undefined)
     const url = asset && httpsUrl(asset.browser_download_url)
     let notes = str(rel.body, 5000).replace(/\r\n/g, '\n')
     if (notes.length > NOTES_LIMIT) notes = notes.slice(0, NOTES_LIMIT).replace(/\s+\S*$/, '') + '…'

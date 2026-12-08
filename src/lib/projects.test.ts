@@ -199,6 +199,19 @@ describe('parseReleases', () => {
     })
   })
 
+  it('Binder: свежий AHK, приоритет AHK над ZIP и запасной ZIP для старых релизов', () => {
+    const ahk = { name: 'Binder-by-Hatiksu.ahk', browser_download_url: 'https://x/binder.ahk' }
+    const zip = { name: 'binder.zip', browser_download_url: 'https://x/binder.zip' }
+    const releases = parseReleases([
+      { tag_name: 'v0.14.2', published_at: '2026-12-04T22:14:00Z', assets: [zip] },
+      { tag_name: 'v0.15.0', published_at: '2026-12-07T11:30:00Z', assets: [zip, ahk] },
+      { tag_name: 'v0.15.1', published_at: '2026-12-07T11:34:00Z', assets: [ahk] },
+    ], ['ahk', 'zip'])
+    const p = { ...parseManifest({ title: 'Binder', description: 'B' }, source)!, releases }
+    expect(latestInstaller(p)).toMatchObject({ tag: 'v0.15.1', url: ahk.browser_download_url })
+    expect(releases.map((r) => r.installer?.name)).toEqual([ahk.name, ahk.name, zip.name])
+  })
+
   it('latestInstaller — свежий релиз, в котором есть .exe', () => {
     const p = { ...parseManifest({ title: 'A', description: 'B' }, source)!, releases: parseReleases(raw) }
     expect(latestInstaller(p)).toMatchObject({ tag: 'v1.0.0', downloads: 7 })

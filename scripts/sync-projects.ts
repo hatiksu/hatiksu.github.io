@@ -199,7 +199,10 @@ async function main() {
   const languages: Record<string, number>[] = []
   for (const p of projects) {
     if (!p.repo) continue
-    const releases = parseReleases(await optional<unknown>(`repos/${p.repo}/releases?per_page=20`, []), p.repo === 'hatiksu/ahk_binder' ? 'zip' : 'exe')
+    const releases = parseReleases(
+      await optional<unknown>(`repos/${p.repo}/releases?per_page=20`, []),
+      p.repo === 'hatiksu/ahk_binder' ? ['ahk', 'zip'] : undefined,
+    )
     if (releases.length) {
       p.releases = releases
       console.log(`  ↳ ${p.repo}: релизов ${releases.length}, последний ${releases[0].tag}`)

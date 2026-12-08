@@ -128,7 +128,7 @@ export function ProjectPage({ slug }: { slug: string }) {
                   </div>
                 ))}
               </dl>
-              <p className={styles.hint}>{project.repo === 'hatiksu/ahk_binder' ? t.project.archiveHint : t.project.installHint}</p>
+              <p className={styles.hint}>{project.repo === 'hatiksu/ahk_binder' ? t.project.binderHint : t.project.installHint}</p>
             </Reveal>
           )}
         </div>

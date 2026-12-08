@@ -89,7 +89,7 @@ export const en: Dict = {
     close: 'Close',
     loading: 'Loading…',
     unavailable: 'The embedded version appears after the site is built (npm run apps).',
-    archiveHint: 'Requires Windows and AutoHotkey v2. Extract the ZIP and run Binder by Hatiksu.ahk.',
+    binderHint: 'Requires Windows and AutoHotkey v2. Open the downloaded .ahk file. If an older version only comes as a ZIP, extract it first.',
     installHint: 'Windows 10/11, 64-bit. If SmartScreen appears, choose “More info → Run anyway”.',
     version: 'Version',
     size: 'Size',

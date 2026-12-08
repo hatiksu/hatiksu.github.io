@@ -14,7 +14,7 @@
       "points": [
         "Например, набери .банк и нажми пробел. В чате появится /ctp 315 -277 54.",
         "Триггеры можно искать, редактировать и переносить между профилями через файлы .txt.",
-        "Для запуска установи AutoHotkey v2, распакуй ZIP целиком и открой Binder by Hatiksu.ahk."
+        "Установи AutoHotkey v2, скачай и открой Binder-by-Hatiksu.ahk."
       ],
       "mockup": "generic",
       "icon": "🚀",
@@ -26,130 +26,130 @@
         "points": [
           "Type .банк followed by a space to insert /ctp 315 -277 54 in chat.",
           "Search and edit triggers, or move them between profiles using .txt files.",
-          "Install AutoHotkey v2, extract the entire ZIP and open Binder by Hatiksu.ahk."
+          "Install AutoHotkey v2, then download and open Binder-by-Hatiksu.ahk."
         ]
       },
       "updatedAt": "2026-11-25T12:04:46Z",
       "order": 0,
       "releases": [
         {
-          "tag": "v0.11.0",
-          "name": "Binder by Hatiksu 0.11.0",
-          "publishedAt": "2026-11-25T11:48:22Z",
-          "notes": "Добавлены массовые наказания. Вводи готовые команды и добавляй их в список. Выдача запускается назначенной клавишей в игре, команды отправляются по порядку раз в секунду.\n\nДобавлен глобальный кликер с выбором кнопки мыши и интервала. Одна назначенная клавиша включает и выключает его в любом приложении. При смене окна он продолжает работать.\n\nУбраны лишние задержки обычных триггеров и служебные подписи на страницах. В настройках убран выбор окна игры, оставшиеся поля и кнопки сгруппированы.\n\nПри обновлении сохраните папку `data`.\n\n[Поддержка в Discord](https://discord.gg/HhEAgE3XGZ).",
+          "tag": "v0.15.1",
+          "name": "Binder by Hatiksu 0.15.1",
+          "publishedAt": "2026-12-07T11:34:19Z",
+          "notes": "Исправлено отображение правил: разделы и текст находятся в отдельных колонках, пункты не склеиваются. Подсветка больше не сдвигает текст и не меняет переносы строк. Между номером пункта и текстом появился отступ, прокрутка разделов сохраняется.\n\nУбраны мероприятия, семейные таймеры и памятка. Триггеры и кликер теперь работают только в игре. При переключении в другое окно кликер останавливается.\n\n[Поддержка в Discord](https://discord.gg/HhEAgE3XGZ).",
           "installer": {
-            "name": "Binder-by-Hatiksu-v0.11.0.zip",
-            "url": "https://github.com/hatiksu/ahk_binder/releases/download/v0.11.0/Binder-by-Hatiksu-v0.11.0.zip",
-            "size": 231797,
-            "downloads": 4
-          }
-        },
-        {
-          "tag": "v0.10.7",
-          "name": "Binder by Hatiksu 0.10.7",
-          "publishedAt": "2026-11-25T11:36:56Z",
-          "notes": "Исправлено повторное срабатывание триггеров на пробеле и Enter. После подстановки сокращение сбрасывается, чтобы повторное нажатие не вставляло команду заново и не стирало уже введённый текст. Исправление работает и для команд при входе.\n\nПри обновлении сохраните папку `data`.\n\n[Поддержка в Discord](https://discord.gg/HhEAgE3XGZ).",
-          "installer": {
-            "name": "Binder-by-Hatiksu-v0.10.7.zip",
-            "url": "https://github.com/hatiksu/ahk_binder/releases/download/v0.10.7/Binder-by-Hatiksu-v0.10.7.zip",
-            "size": 226054,
-            "downloads": 1
-          }
-        },
-        {
-          "tag": "v0.10.6",
-          "name": "Binder by Hatiksu 0.10.6",
-          "publishedAt": "2026-11-24T20:15:50Z",
-          "notes": "В настройках появилась кнопка «Перезапустить биндер». Перед перезапуском сохраняются параметры профиля, старый OCR-процесс завершается.\n\nВставка через буфер обмена убрана. Текст триггеров, биндов и команд при входе передаётся быстрым прямым вводом.\n\nПри обновлении сохраните папку `data`.\n\n[Поддержка в Discord](https://discord.gg/HhEAgE3XGZ).",
-          "installer": {
-            "name": "Binder-by-Hatiksu-v0.10.6.zip",
-            "url": "https://github.com/hatiksu/ahk_binder/releases/download/v0.10.6/Binder-by-Hatiksu-v0.10.6.zip",
-            "size": 225978,
-            "downloads": 3
-          }
-        },
-        {
-          "tag": "v0.10.5",
-          "name": "Binder by Hatiksu 0.10.5",
-          "publishedAt": "2026-11-24T19:17:39Z",
-          "notes": "В истории обновлений вместо «Предыдущая версия» теперь отображается дата выхода релиза. У текущей версии сохранена прежняя подпись.\n\nПри обновлении сохраните папку `data`.\n\n[Поддержка в Discord](https://discord.gg/HhEAgE3XGZ).",
-          "installer": {
-            "name": "Binder-by-Hatiksu-v0.10.5.zip",
-            "url": "https://github.com/hatiksu/ahk_binder/releases/download/v0.10.5/Binder-by-Hatiksu-v0.10.5.zip",
-            "size": 226385,
-            "downloads": 3
-          }
-        },
-        {
-          "tag": "v0.10.4",
-          "name": "Binder by Hatiksu 0.10.4",
-          "publishedAt": "2026-11-19T16:28:31Z",
-          "notes": "Текст триггеров, биндов и команд при входе теперь вставляется целиком, без побуквенного набора. Пробелы в шаблонах объединяются с текстом, а Enter и перемещения курсора выполняются в прежнем порядке.\n\nПосле вставки восстанавливается буфер обмена. Если за это время вы скопировали что-то новое, новое содержимое сохраняется.\n\nПри обновлении сохраните папку `data`.\n\n[Поддержка в Discord](https://discord.gg/HhEAgE3XGZ).",
-          "installer": {
-            "name": "Binder-by-Hatiksu-v0.10.4.zip",
-            "url": "https://github.com/hatiksu/ahk_binder/releases/download/v0.10.4/Binder-by-Hatiksu-v0.10.4.zip",
-            "size": 225966,
+            "name": "Binder-by-Hatiksu.ahk",
+            "url": "https://github.com/hatiksu/ahk_binder/releases/download/v0.15.1/Binder-by-Hatiksu.ahk",
+            "size": 1586203,
             "downloads": 5
           }
         },
         {
-          "tag": "v0.10.3",
-          "name": "Binder by Hatiksu 0.10.3",
-          "publishedAt": "2026-11-19T16:19:52Z",
-          "notes": "Исправлено накопление фоновых OCR-процессов после перезапусков. Обработка ввода стала легче, а неизменившиеся данные автосчётчика больше не перечитываются постоянно.\n\nОверлей репортов уменьшен: остались только счётчики за день и неделю, без крупных заголовков и шкалы.\n\nНа главной добавлены поля `%chhdis%`, `%chcrimedis%` и `%chgosdis%` для чифхелперов, чифкрайма и чифгос. Значения сохраняются и подставляются в шаблоны.\n\nПодтверждение закрытия репорта больше не сбрасывается при быстром открытии следующего обращения после пустой панели.\n\nПри обновлении сохраните папку `data`.\n\n[Поддержка в Discord](https://discord.gg/HhEAgE3XGZ).",
+          "tag": "v0.15.0",
+          "name": "Binder by Hatiksu 0.15.0",
+          "publishedAt": "2026-12-07T11:22:29Z",
+          "notes": "Раздел правил переделан. Разделы и результаты поиска находятся слева, полный текст - справа, без отдельных окон. Найденные слова подсвечиваются, к нужной главе можно перейти через список.\n\nПоиск по названию показывает раздел один раз. В результатах по тексту видны номера пунктов и короткие отрывки, без повторяющихся заголовков в каждой строке.\n\nКнопка одежды госорганизаций перенесена наверх, рядом с правилами.\n\n[Поддержка в Discord](https://discord.gg/HhEAgE3XGZ).",
           "installer": {
-            "name": "Binder-by-Hatiksu-v0.10.3.zip",
-            "url": "https://github.com/hatiksu/ahk_binder/releases/download/v0.10.3/Binder-by-Hatiksu-v0.10.3.zip",
-            "size": 224725,
-            "downloads": 1
-          }
-        },
-        {
-          "tag": "v0.10.2",
-          "name": "Binder by Hatiksu 0.10.2",
-          "publishedAt": "2026-11-19T15:45:59Z",
-          "notes": "Добавлена команда `/gm` в «Команды при входе». Отметьте её, чтобы запускать вместе с остальным набором.\n\nПри обновлении сохраните папку `data`.\n\n[Поддержка в Discord](https://discord.gg/HhEAgE3XGZ).",
-          "installer": {
-            "name": "Binder-by-Hatiksu-v0.10.2.zip",
-            "url": "https://github.com/hatiksu/ahk_binder/releases/download/v0.10.2/Binder-by-Hatiksu-v0.10.2.zip",
-            "size": 223918,
-            "downloads": 3
-          }
-        },
-        {
-          "tag": "v0.10.1",
-          "name": "Binder by Hatiksu 0.10.1",
-          "publishedAt": "2026-11-19T15:44:11Z",
-          "notes": "Убраны дубли выбора ESP и фракции с главной. Отдельных кнопок /esp и /templeader в списке команд тоже больше нет.\n\nESP добавляется в набор выбором типа 1, 2 или 3. Темплидерка добавляется выбором фракции. Для исключения из набора доступны «Выкл.» и «Не использовать».\n\nИсправлена белая заливка кнопок после изменения текста.\n\nПри обновлении сохраните папку `data`.\n\n[Поддержка в Discord](https://discord.gg/HhEAgE3XGZ).",
-          "installer": {
-            "name": "Binder-by-Hatiksu-v0.10.1.zip",
-            "url": "https://github.com/hatiksu/ahk_binder/releases/download/v0.10.1/Binder-by-Hatiksu-v0.10.1.zip",
-            "size": 223892,
+            "name": "Binder-by-Hatiksu.ahk",
+            "url": "https://github.com/hatiksu/ahk_binder/releases/download/v0.15.0/Binder-by-Hatiksu.ahk",
+            "size": 1598824,
             "downloads": 2
           }
         },
         {
-          "tag": "v0.10.0",
-          "name": "Binder by Hatiksu 0.10.0",
-          "publishedAt": "2026-11-19T15:19:48Z",
-          "notes": "На главной появилась кнопка «Команды при входе». Отметьте нужные команды и запускайте весь набор одним триггером или сочетанием клавиш. По умолчанию это `.вход` и пробел в открытом чате игры.\n\nДля ESP доступны варианты 1, 2 и 3. Для /templeader выбирается фракция, варианта 0 нет. Выбор сохраняется после перезапуска. При переключении в другое окно выполнение команд останавливается.\n\nКомментарии из кода проекта удалены.\n\nПри обновлении сохраните папку `data`.\n\n[Поддержка в Discord](https://discord.gg/HhEAgE3XGZ).",
+          "tag": "v0.14.3",
+          "name": "Binder by Hatiksu 0.14.3",
+          "publishedAt": "2026-12-07T11:10:34Z",
+          "notes": "Исправлена отправка триггеров по Enter: теперь команда отправляется первым нажатием, без дополнительного пробела и повторного Enter.\n\nШаблоны с {enter} и {rep} отправляются один раз. Подстановка по пробелу работает как раньше.\n\n[Поддержка в Discord](https://discord.gg/HhEAgE3XGZ).",
           "installer": {
-            "name": "Binder-by-Hatiksu-v0.10.0.zip",
-            "url": "https://github.com/hatiksu/ahk_binder/releases/download/v0.10.0/Binder-by-Hatiksu-v0.10.0.zip",
-            "size": 224065,
+            "name": "Binder-by-Hatiksu.ahk",
+            "url": "https://github.com/hatiksu/ahk_binder/releases/download/v0.14.3/Binder-by-Hatiksu.ahk",
+            "size": 1592514,
             "downloads": 1
           }
         },
         {
-          "tag": "v0.9.1",
-          "name": "Binder by Hatiksu 0.9.1",
-          "publishedAt": "2026-11-18T21:26:38Z",
-          "notes": "Обновлена ссылка на сервер Discord в приложении и документации.\n\nДля обновления распакуйте архив и сохраните свою папку `data`.\n\n[Поддержка в Discord](https://discord.gg/HhEAgE3XGZ)",
+          "tag": "v0.14.2",
+          "name": "Binder by Hatiksu 0.14.2",
+          "publishedAt": "2026-12-04T22:14:06Z",
+          "notes": "Интервал кликера теперь сохраняется без его запуска. Удалённые триггеры убираются из избранного.\n\nАвтоподсчёт репортов восстанавливается после сбоя фонового процесса. Ручная поправка и автоматический подсчёт больше не перезаписывают изменения друг друга.\n\n[Поддержка в Discord](https://discord.gg/HhEAgE3XGZ).",
           "installer": {
-            "name": "Binder-by-Hatiksu-v0.9.1.zip",
-            "url": "https://github.com/hatiksu/ahk_binder/releases/download/v0.9.1/Binder-by-Hatiksu-v0.9.1.zip",
-            "size": 225213,
-            "downloads": 4
+            "name": "Binder-by-Hatiksu.ahk",
+            "url": "https://github.com/hatiksu/ahk_binder/releases/download/v0.14.2/Binder-by-Hatiksu.ahk",
+            "size": 1590691,
+            "downloads": 5
+          }
+        },
+        {
+          "tag": "v0.14.1",
+          "name": "Binder by Hatiksu 0.14.1",
+          "publishedAt": "2026-12-04T22:07:05Z",
+          "notes": "Исправлено смещение гайда и истории обновлений при увеличенном масштабе Windows. Биндер теперь открывается на основном мониторе.\n\nНазвание в боковом меню помещается на одной строке при смене шрифта и размера текста.\n\n[Поддержка в Discord](https://discord.gg/HhEAgE3XGZ).",
+          "installer": {
+            "name": "Binder-by-Hatiksu.ahk",
+            "url": "https://github.com/hatiksu/ahk_binder/releases/download/v0.14.1/Binder-by-Hatiksu.ahk",
+            "size": 1585949,
+            "downloads": 2
+          }
+        },
+        {
+          "tag": "v0.14.0",
+          "name": "Binder by Hatiksu 0.14.0",
+          "publishedAt": "2026-12-04T19:43:47Z",
+          "notes": "Исправлена обрезка окна при увеличенном масштабе Windows. На небольших экранах недостающая часть интерфейса доступна через прокрутку.\n\nМассовая выдача отправляет готовые команды по игровому бинду с выбранной паузой. Список и отметки отправки сохраняются, после остановки можно продолжить без повторов.\n\nДобавлены свои команды при входе, мероприятия с объявлениями и транспортными шаблонами, семейные таймеры и памятка по командам. У кликера появился режим удержания клавиши. Исправлена ошибка повторного открытия окон.\n\n[Поддержка в Discord](https://discord.gg/HhEAgE3XGZ).",
+          "installer": {
+            "name": "Binder-by-Hatiksu.ahk",
+            "url": "https://github.com/hatiksu/ahk_binder/releases/download/v0.14.0/Binder-by-Hatiksu.ahk",
+            "size": 1583026,
+            "downloads": 5
+          }
+        },
+        {
+          "tag": "v0.13.5",
+          "name": "Binder by Hatiksu 0.13.5",
+          "publishedAt": "2026-12-04T19:20:04Z",
+          "notes": "В репортах появились кнопки +1 и -1. Поправки сохраняются после перезапуска и учитываются в статистике и оверлее.\n\nПоиск триггеров приостанавливается при переключении в игру. Сокращения работают и в другой раскладке, точные совпадения в поиске показываются первыми. Добавлены Ctrl+F и кнопка очистки поиска.\n\nИзбранное сохраняется при переименовании триггера. Прозрачность счётчика можно менять без перезапуска.\n\n[Поддержка в Discord](https://discord.gg/HhEAgE3XGZ).",
+          "installer": {
+            "name": "Binder-by-Hatiksu.ahk",
+            "url": "https://github.com/hatiksu/ahk_binder/releases/download/v0.13.5/Binder-by-Hatiksu.ahk",
+            "size": 1541089,
+            "downloads": 5
+          }
+        },
+        {
+          "tag": "v0.13.4",
+          "name": "Binder by Hatiksu 0.13.4",
+          "publishedAt": "2026-11-29T19:55:19Z",
+          "notes": "Восстановлено обновление с версии 0.12.0: старый обновлятор снова получает подходящий пакет и переводит биндер на однофайловую сборку. Личные данные сохраняются.\n\nСтраница обновлений переделана. Текущая и последняя версии показаны отдельными блоками, описание релиза отображается с нормальными абзацами и выделением.\n\nЗаголовки и ненумерованные подзаголовки внутри правил теперь крупнее, выделены жирным и отделены отступами.\n\nДля запуска скачивайте `Binder-by-Hatiksu.ahk`. ZIP нужен для совместимости со старым обновлятором, внутри тоже готовая однофайловая сборка.\n\n[Поддержка в Discord](https://discord.gg/HhEAgE3XGZ).",
+          "installer": {
+            "name": "Binder-by-Hatiksu.ahk",
+            "url": "https://github.com/hatiksu/ahk_binder/releases/download/v0.13.4/Binder-by-Hatiksu.ahk",
+            "size": 1528726,
+            "downloads": 3
+          }
+        },
+        {
+          "tag": "v0.13.3",
+          "name": "Binder by Hatiksu 0.13.3",
+          "publishedAt": "2026-11-29T19:40:02Z",
+          "notes": "Исправлены тёмные полосы и пятна на фоне текста после смены темы. Поля Discord, нормы, статистика, история репортов и подписи теперь используют цвета выбранной темы. Исправление применяется и к остальным страницам и диалогам.\n\nУбраны оставшиеся полосы под заголовками настроек и оверлеев. Оттенки полей, выбора клавиш и категорий согласованы с темой. Кнопки управления оверлеями расширены, чтобы названия помещались целиком.\n\nСкачайте `Binder-by-Hatiksu.ahk`. Папку `data` сохраните.\n\n[Поддержка в Discord](https://discord.gg/HhEAgE3XGZ).",
+          "installer": {
+            "name": "Binder-by-Hatiksu.ahk",
+            "url": "https://github.com/hatiksu/ahk_binder/releases/download/v0.13.3/Binder-by-Hatiksu.ahk",
+            "size": 1522529,
+            "downloads": 1
+          }
+        },
+        {
+          "tag": "v0.13.2",
+          "name": "Binder by Hatiksu 0.13.2",
+          "publishedAt": "2026-11-29T19:29:49Z",
+          "notes": "Правила теперь показаны компактным текстом: номер пункта идёт в строке, наказания и подписи к исключениям и пояснениям выделены красным.\n\nКарточки, подпись про сохранённую копию и кнопка «Читать правила» убраны. Нажатие на название раздела открывает его сразу. В результатах поиска показаны номер пункта и полное название раздела. Кнопка «Все разделы» убрана, поиск растянут на всю ширину.\n\nСкачайте `Binder-by-Hatiksu.ahk`. Папку `data` сохраните.\n\n[Поддержка в Discord](https://discord.gg/HhEAgE3XGZ).",
+          "installer": {
+            "name": "Binder-by-Hatiksu.ahk",
+            "url": "https://github.com/hatiksu/ahk_binder/releases/download/v0.13.2/Binder-by-Hatiksu.ahk",
+            "size": 1519387,
+            "downloads": 2
           }
         }
       ]
