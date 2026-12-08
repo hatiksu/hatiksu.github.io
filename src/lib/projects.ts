@@ -154,7 +154,7 @@ export function parseManifest(raw: unknown, source: ManifestSource): PortfolioPr
 
 type ReleaseFormat = 'exe' | 'ahk' | 'zip'
 
-export function parseReleases(raw: unknown, formats: readonly ReleaseFormat[] = ['exe']): Release[] {
+export function parseReleases(raw: unknown, formats: readonly ReleaseFormat[] = ['exe'], limit = MAX_RELEASES): Release[] {
   if (!Array.isArray(raw)) return []
   const releases: Release[] = []
   for (const r of raw) {
@@ -179,7 +179,7 @@ export function parseReleases(raw: unknown, formats: readonly ReleaseFormat[] = 
       ...(asset && url ? { installer: { name: str(asset.name, 200), url, size: num(asset.size), downloads: num(asset.download_count) } } : {}),
     })
   }
-  return releases.sort((a, b) => b.publishedAt.localeCompare(a.publishedAt)).slice(0, MAX_RELEASES)
+  return releases.sort((a, b) => b.publishedAt.localeCompare(a.publishedAt)).slice(0, limit)
 }
 
 export function mergeProjects(projects: PortfolioProject[]): PortfolioProject[] {
